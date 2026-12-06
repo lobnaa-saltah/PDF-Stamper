@@ -1,10 +1,4 @@
-@font-face {
-    font-family: 'Cairo';
-    src: url('../fonts/cairo.ttf') format('truetype');
-    font-weight: 100 900;
-    font-style: normal;
-    font-display: swap;
-}
+/* Cairo @font-face rules are loaded locally via ~/fonts/cairo/cairo.css */
 
 :root {
     --primary: #1d4ed8;
